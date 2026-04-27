@@ -23,4 +23,3 @@ Command-line builds require JDK 17 and the Android SDK:
 ```
 
 This app is intended for personal/sideloaded use. Google Play restricts public apps that request Call Log permissions.
-
