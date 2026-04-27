@@ -1,0 +1,44 @@
+.gradle/
+.idea/
+.kotlin/
+*.iml
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+
+# Android Studio
+*.ipr
+*.iws
+.navigation/
+.settings/
+.project
+.classpath
+
+# Android build outputs
+*/build/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# Signing and secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+
+# Logs and local OS files
+*.log
+hs_err_pid*
+replay_pid*
+Thumbs.db
+.DS_Store
